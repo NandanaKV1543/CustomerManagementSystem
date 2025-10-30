@@ -1,0 +1,27 @@
+# Visual Studio temporary and build files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.vsidx
+
+# Backup and archive files
+*.zip
+*.rar
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Others
+*.tmp
+*.bak
+*.FileListAbsolute.txt
+*.pdb
