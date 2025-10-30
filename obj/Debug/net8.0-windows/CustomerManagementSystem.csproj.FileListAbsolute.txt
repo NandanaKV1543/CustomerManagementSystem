@@ -144,7 +144,6 @@ C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\
 C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\CustomerManagementSystem.pdb
 C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\CustomerManagementSystem.genruntimeconfig.cache
 C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\ref\CustomerManagementSystem.dll
-C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\CustomerManagementSystem.sourcelink.json
 C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\View\AddEditCustomerWindow.baml
 C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\View\AddEditCustomerWindow.g.cs
 C:\Users\48user1\source\repos\CustomerManagementSystem\CustomerManagementSystem\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs

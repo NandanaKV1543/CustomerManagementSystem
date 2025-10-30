@@ -30,11 +30,11 @@
             </Grid>
 
             <Button Content="Search" Command="{Binding SearchCommand}" 
-                    Width="80" Margin="10,0,0,0" Background="#3498db" Foreground="White"/>
+                    Width="80" Margin="10,0,0,0" Background="#e74c3c" Foreground="White"/>
             <Button Content="Add Customer" Command="{Binding AddCommand}" 
-                    Width="100" Margin="10,0,0,0" Background="#27ae60" Foreground="White"/>
+                    Width="100" Margin="10,0,0,0" Background="#e74c3c" Foreground="White"/>
             <Button Content="Edit" Command="{Binding EditCommand}" 
-                    Width="80" Margin="10,0,0,0" Background="#f39c12" Foreground="White"/>
+                    Width="80" Margin="10,0,0,0" Background="#e74c3c" Foreground="White"/>
             <Button Content="Delete" Command="{Binding DeleteCommand}" 
                     Width="80" Margin="10,0,0,0" Background="#e74c3c" Foreground="White"/>
         </StackPanel>
